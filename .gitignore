@@ -1,0 +1,60 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# env files
+.env
+.env.*
+!.env.example
+
+# secrets / credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+credentials*
+service-account*
+secrets*
+
+# logs / dumps / backups
+*.log
+*.dump
+*.bak
+
+# misc build/runtime artifacts
+tmp/
+test-out.docx
+*-out.docx
+.tsbuildinfo
+*.tsbuildinfo
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# internal AI-assistant / planning docs — not part of the public portfolio narrative
+CLAUDE.md
+AGENTS.md
+docs/superpowers/
+melhorias.md
+DEPLOY.txt
+
+# test coverage output
+coverage/
+
+# defensive patterns: block accidental re-introduction of real client
+# documents (contracts, commercial proposals, executive summaries) at the
+# project root — these must only ever exist as parameterized templates
+# under templates/editable or synthetic samples under templates/reference
+/*[Cc]ontrato*.docx
+/*[Pp]roposta*.docx
+/*[Pp]ropuesta*.docx
+/*[Rr]esumo*[Ee]xecutivo*.docx
+/*[Cc]ontract*.docx
+/*[Pp]roposal*.docx

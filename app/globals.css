@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* ─── Remap "blue" utilities → Quattrus cyan/teal accent ─────────────────── */
+@theme {
+  --color-blue-50:  #EEF9FA;
+  --color-blue-100: #D5F0F2;
+  --color-blue-200: #AAE1E4;
+  --color-blue-300: #7CE3E8;
+  --color-blue-400: #57CDD5;
+  --color-blue-500: #34B5BC;
+  --color-blue-600: #259AA1;
+  --color-blue-700: #1B7A80;
+  --color-blue-800: #135B60;
+  --color-blue-900: #0C3C3F;
+  --color-blue-950: #062629;
+}
+
+/* ─── Design tokens (default = Quattrus) ─────────────────────────────────── */
+:root {
+  /* Brand: petrol/teal */
+  --teal-950: #081413;
+  --teal-900: #0C1F1D;
+  --teal-800: #13302E;
+  --teal-700: #1B4845;
+  --teal-600: #225850;
+  --teal-500: #2C726B;
+  --teal-400: #4E938B;
+
+  /* Cyan accent */
+  --cyan-300: #7CE3E8;
+  --cyan-400: #57CDD5;
+  --cyan-500: #34B5BC;
+  --cyan-600: #259AA1;
+  --cyan-700: #1B7A80;
+
+  /* Ink */
+  --navy-900: #14303F;
+  --navy-700: #1C3A4D;
+  --navy-500: #355064;
+
+  /* Neutrals */
+  --white:    #FFFFFF;
+  --gray-50:  #F4F4F6;
+  --gray-100: #ECEEF0;
+  --gray-200: #DCE0E4;
+  --gray-300: #C2C9CF;
+  --gray-400: #9AA4AC;
+  --gray-500: #6B767E;
+  --gray-600: #4A555D;
+  --gray-900: #1A2226;
+
+  /* Status */
+  --green-500:  #2FB57E;
+  --amber-500:  #E8A33D;
+  --red-500:    #E0573F;
+
+  /* Surfaces */
+  --surface-page:        var(--gray-50);
+  --surface-card:        #FFFFFF;
+  --surface-dark:        var(--teal-900);
+  --surface-dark-panel:  var(--teal-800);
+  --surface-frost:       rgba(255,255,255,0.08);
+  --surface-frost-border: rgba(255,255,255,0.16);
+
+  /* Text */
+  --text-heading:      var(--navy-700);
+  --text-body:         var(--navy-500);
+  --text-muted:        var(--gray-500);
+  --text-on-dark:      #FFFFFF;
+  --text-on-dark-dim:  rgba(255,255,255,0.72);
+
+  /* Accent — overridden per brand */
+  --accent:        var(--cyan-400);
+  --accent-strong: var(--cyan-500);
+  --accent-soft:   rgba(87,205,213,0.14);
+
+  /* Borders */
+  --border-subtle:  var(--gray-200);
+  --border-on-dark: rgba(255,255,255,0.14);
+  --focus-ring:     rgba(87,205,213,0.55);
+
+  /* Radii */
+  --radius-xs:   6px;
+  --radius-sm:   10px;
+  --radius-md:   14px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-pill: 999px;
+
+  /* CTA button — overridden per brand */
+  --cta-text:    var(--navy-900);
+  --shadow-cta:  0 10px 28px rgba(52,181,188,0.40);
+  --gradient-cta: linear-gradient(180deg, #7CE3E8 0%, #57CDD5 46%, #34B5BC 100%);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(20,48,63,0.06);
+  --shadow-sm: 0 2px 8px rgba(20,48,63,0.08);
+  --shadow-md: 0 8px 24px rgba(20,48,63,0.10);
+  --shadow-lg: 0 18px 48px rgba(20,48,63,0.14);
+
+  /* Gradients */
+  --gradient-hero:  radial-gradient(120% 120% at 75% 38%, #225850 0%, #143734 38%, #0C1F1D 72%, #081413 100%);
+  --gradient-panel: linear-gradient(160deg, #173B38 0%, #0E2826 100%);
+  --gradient-light: linear-gradient(180deg, #FFFFFF 0%, #F4F4F6 100%);
+
+  /* Motion */
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:    140ms;
+  --dur-base:    220ms;
+  --dur-slow:    400ms;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body:    'Hanken Grotesk', system-ui, sans-serif;
+}
+
+/* ─── Brand theme overrides (must come AFTER :root to win in cascade) ──────
+   Specificity: [data-brand] = (0,1,0) = same as :root.
+   Order in file decides the winner — these blocks come last, so they win.  */
+
+[data-brand="qualitin"] {
+  /* Navy = cor principal; dourado = cor secundária/destaque */
+  --accent:             #111B2B;
+  --accent-strong:      #BA911A;
+  --accent-soft:        rgba(17, 27, 43, 0.07);
+  --focus-ring:         rgba(186, 145, 26, 0.50);
+  --gradient-cta:       linear-gradient(180deg, #2C3E5A 0%, #1F2F47 46%, #111B2B 100%);
+  --shadow-cta:         0 10px 28px rgba(17, 27, 43, 0.35);
+  --cta-text:           #FFFFFF;
+  --surface-dark:       #0D1520;
+  --surface-dark-panel: #141D2C;
+  --gradient-hero:      radial-gradient(120% 120% at 75% 38%, #1D2537 0%, #131A2A 38%, #0D1220 72%, #080D18 100%);
+  --gradient-panel:     linear-gradient(160deg, #182134 0%, #111828 100%);
+}
+
+[data-brand="quattrus"] {
+  --accent:             #2EA3A8;
+  --accent-strong:      #1C6467;
+  --accent-soft:        rgba(28, 100, 103, 0.12);
+  --focus-ring:         rgba(28, 100, 103, 0.45);
+  --gradient-cta:       linear-gradient(180deg, #4BC0C5 0%, #2EA3A8 46%, #1C6467 100%);
+  --shadow-cta:         0 10px 28px rgba(28, 100, 103, 0.40);
+  --cta-text:           #FFFFFF;
+}
+
+[data-brand="qplus"] {
+  --accent:             #2C3E5A;
+  --accent-strong:      #111B2B;
+  --accent-soft:        rgba(17, 27, 43, 0.08);
+  --focus-ring:         rgba(17, 27, 43, 0.30);
+  --gradient-cta:       linear-gradient(180deg, #2C3E5A 0%, #1F2F47 46%, #111B2B 100%);
+  --shadow-cta:         0 10px 28px rgba(17, 27, 43, 0.30);
+  --cta-text:           #FFFFFF;
+  --surface-dark:       #0B1120;
+  --surface-dark-panel: #111B2B;
+  --gradient-hero:      radial-gradient(120% 120% at 75% 38%, #162035 0%, #0D1826 38%, #080F1A 72%, #040810 100%);
+  --gradient-panel:     linear-gradient(160deg, #111B2B 0%, #0B1320 100%);
+}
+
+/* ─── Base layer ─────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--gray-50);
+  }
+
+  * { box-sizing: border-box; }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* ─── Logo crossfade animation (subtle opacity only, per ui-ux-pro-max §7) ─ */
+@keyframes logoFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @keyframes logoFadeIn {
+    from { opacity: 1; }
+    to   { opacity: 1; }
+  }
+}
+
+/* ─── CTA gradient button ────────────────────────────────────────────────── */
+.btn-cta {
+  background: var(--gradient-cta);
+  box-shadow: var(--shadow-cta);
+  color: var(--cta-text);
+  font-family: var(--font-body);
+  font-weight: 600;
+  transition: opacity var(--dur-fast) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-fast) var(--ease-out);
+}
+.btn-cta:hover:not(:disabled) {
+  opacity: 0.92;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-cta);
+  filter: brightness(1.08);
+}
+.btn-cta:active:not(:disabled) {
+  opacity: 0.88;
+  transform: none;
+  filter: none;
+}
+.btn-cta:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}

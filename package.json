@@ -1,0 +1,41 @@
+{
+  "name": "contrato-automacao",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "analyze-template": "tsx scripts/analyze-template.ts",
+    "create-editable-template": "tsx scripts/create-editable-template.ts"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.9.1",
+    "docx": "^9.7.1",
+    "docxtemplater": "^3.50.0",
+    "mammoth": "^1.12.1",
+    "next": "^15.3.3",
+    "openai": "^7.4.0",
+    "pdf-parse": "^1.1.4",
+    "pizzip": "^3.1.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.54.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^20.17.10",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.2",
+    "tailwindcss": "^4.1.8",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.11"
+  }
+}

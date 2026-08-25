@@ -1,0 +1,12 @@
+.next
+node_modules
+.git
+.gitignore
+*.md
+.env*.local
+docs
+node_modules
+.next
+.git
+.env
+.env.*
