@@ -4,6 +4,8 @@ Full-stack document automation platform for generating structured multilingual c
 
 `Production Application` · `Full-Stack` · `Document Automation` · `Portfolio Edition` · `End-to-End Development`
 
+[![CI](https://github.com/wialmeida/multilingual-contract-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/wialmeida/multilingual-contract-automation/actions/workflows/ci.yml)
+
 <!-- TODO: Add sanitized form screenshot -->
 
 <!-- TODO: Add generated document preview -->
@@ -268,3 +270,4 @@ Full-Stack Software Developer
 
 Portfolio: https://meu-porfolio.vercel.app/
 GitHub: https://github.com/wialmeida
+Repository: https://github.com/wialmeida/multilingual-contract-automation
